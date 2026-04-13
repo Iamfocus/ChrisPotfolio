@@ -1,0 +1,19 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#141A25"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="url(#bg1)" stroke="#2C3956"/>
+  <rect x="130" y="140" width="460" height="620" rx="24" fill="#121A2B"/>
+  <rect x="660" y="140" width="810" height="130" rx="18" fill="#1E2B45"/>
+  <rect x="660" y="300" width="810" height="460" rx="20" fill="#0E1626"/>
+  <path d="M780 615C860 525 920 585 995 515C1070 445 1110 460 1160 390" stroke="#FF5F8D" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="780" cy="615" r="17" fill="#FF5F8D"/>
+  <circle cx="995" cy="515" r="17" fill="#6F8EFF"/>
+  <circle cx="1160" cy="390" r="17" fill="#37D6B5"/>
+  <text x="170" y="245" fill="#E9F1FF" font-size="64" font-family="Poppins, Arial, sans-serif" font-weight="700">SEO Growth System</text>
+  <text x="170" y="320" fill="#9FB3D5" font-size="36" font-family="Poppins, Arial, sans-serif">0 to 8K Clicks in 6 months</text>
+  <defs>
+    <linearGradient id="bg1" x1="70" y1="70" x2="1530" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2436"/>
+      <stop offset="1" stop-color="#121A2A"/>
+    </linearGradient>
+  </defs>
+</svg>

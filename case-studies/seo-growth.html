@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<title>Case Study | SEO Growth & Blog Monetization</title>
+    <meta
+      name="description"
+      content="From zero to 410,000+ impressions in 6 months: how a structured SEO strategy built a traffic and revenue engine."
+    />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Christopher Abarikwu" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Clash+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #080d14;
+        --bg-soft: #0d1522;
+        --panel: rgba(16, 25, 40, 0.9);
+        --panel-2: rgba(13, 21, 34, 0.92);
+        --line: rgba(169, 190, 230, 0.18);
+        --line-strong: rgba(169, 190, 230, 0.3);
+        --text: #edf4ff;
+        --muted: #9bb0d1;
+        --brand: #ff5f8b;
+        --brand-soft: rgba(255, 95, 139, 0.15);
+        --shadow: 0 22px 34px rgba(2, 7, 14, 0.5);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Manrope", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(980px 460px at 8% 0%, rgba(75, 111, 202, 0.24), transparent 72%),
+          radial-gradient(760px 400px at 96% 92%, rgba(255, 96, 143, 0.14), transparent 76%),
+          linear-gradient(165deg, #0b111a 0%, #070c13 64%, #060a11 100%);
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Clash Display", "Manrope", sans-serif;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+
+      p,
+      li {
+        margin: 0;
+        line-height: 1.7;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .page {
+        width: 100%;
+        padding-bottom: 4rem;
+      }
+
+      .back {
+        position: sticky;
+        top: 14px;
+        z-index: 40;
+        margin: 0.9rem 0 0;
+        padding-left: clamp(1rem, 4vw, 4rem);
+      }
+
+      .back a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 999px;
+        background: rgba(8, 14, 24, 0.88);
+        color: #d8e5fd;
+        padding: 0.46rem 0.82rem;
+        font-size: 0.8rem;
+        backdrop-filter: blur(8px);
+      }
+
+      .hero {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 0.8rem auto 0;
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        background:
+          radial-gradient(720px 300px at 88% 8%, rgba(255, 95, 139, 0.1), transparent 74%),
+          radial-gradient(620px 300px at 6% 90%, rgba(87, 125, 214, 0.2), transparent 72%),
+          linear-gradient(150deg, rgba(16, 25, 40, 0.94), rgba(11, 19, 32, 0.92));
+        box-shadow: var(--shadow);
+        padding: clamp(1rem, 2.4vw, 2rem);
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
+        gap: 1.2rem;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        color: #ff89ae;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.72rem;
+        font-weight: 700;
+        margin-bottom: 0.7rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.2rem, 4.6vw, 4.3rem);
+        max-width: 12ch;
+      }
+
+      .hero-sub {
+        margin-top: 0.8rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+        max-width: 54ch;
+      }
+
+      .proof {
+        border: 1px solid rgba(255, 124, 166, 0.3);
+        border-radius: 18px;
+        background: rgba(9, 16, 28, 0.86);
+        padding: 0.72rem;
+        display: grid;
+        align-content: start;
+        gap: 0.56rem;
+      }
+
+      .proof img {
+        width: 100%;
+        border-radius: 12px;
+        border: 1px solid var(--line-strong);
+        display: block;
+      }
+
+      .proof-note {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(11, 18, 30, 0.78);
+        padding: 0.52rem 0.62rem;
+      }
+
+      .proof-note strong {
+        display: block;
+        color: #f2f7ff;
+        font-size: 0.9rem;
+      }
+
+      .proof-note span {
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .facts {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 0.9rem auto 0;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.6rem;
+      }
+
+      .fact {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--panel-2);
+        padding: 0.64rem;
+      }
+
+      .fact strong {
+        display: block;
+        color: #f2f7ff;
+        font-size: 0.94rem;
+      }
+
+      .fact span {
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+
+      .layout {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 1rem auto 0;
+        display: grid;
+        grid-template-columns: 250px minmax(0, 1fr);
+        gap: 0.9rem;
+      }
+
+      .chapters {
+        position: sticky;
+        top: 84px;
+        align-self: start;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 0.7rem;
+        display: grid;
+        gap: 0.42rem;
+      }
+
+      .chapters a {
+        border: 1px solid transparent;
+        border-radius: 999px;
+        background: rgba(10, 18, 30, 0.72);
+        color: #d0def6;
+        padding: 0.32rem 0.58rem;
+        font-size: 0.76rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .chapters a:hover {
+        border-color: rgba(255, 123, 166, 0.5);
+      }
+
+      .content {
+        display: grid;
+        gap: 0.8rem;
+      }
+
+      .block {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 1rem;
+        transition: border-color 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+      }
+
+      .block:hover {
+        border-color: rgba(255, 130, 171, 0.34);
+      }
+
+      .block h2 {
+        font-size: clamp(1.35rem, 2.2vw, 2.1rem);
+        margin-bottom: 0.5rem;
+      }
+
+      .block h3 {
+        margin-top: 0.72rem;
+        margin-bottom: 0.24rem;
+        font-size: 1.06rem;
+      }
+
+      .block p,
+      .block li {
+        color: var(--muted);
+        font-size: 0.98rem;
+      }
+
+      .block ul {
+        margin: 0.36rem 0 0;
+        padding-left: 1.1rem;
+        display: grid;
+        gap: 0.28rem;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.62rem;
+      }
+
+      .tile {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(10, 18, 30, 0.72);
+        padding: 0.7rem;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 0.58rem;
+      }
+
+      .step {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(10, 18, 30, 0.72);
+        padding: 0.68rem;
+      }
+
+      .step h3 {
+        margin: 0;
+      }
+
+      .results {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.56rem;
+      }
+
+      .metric {
+        border: 1px solid rgba(255, 124, 166, 0.36);
+        border-radius: 12px;
+        background: linear-gradient(145deg, var(--brand-soft), rgba(10, 18, 30, 0.78));
+        padding: 0.64rem;
+      }
+
+      .metric strong {
+        display: block;
+        color: #ff9cbe;
+        font-family: "Clash Display", "Manrope", sans-serif;
+        font-size: 1.2rem;
+      }
+
+      .metric span {
+        color: #dbe8ff;
+        font-size: 0.82rem;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.58rem;
+      }
+
+      .placeholder {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background:
+          radial-gradient(240px 130px at 86% 14%, rgba(255, 95, 139, 0.18), transparent 74%),
+          linear-gradient(150deg, rgba(15, 24, 38, 0.92), rgba(9, 16, 28, 0.9));
+        min-height: 190px;
+        padding: 0.64rem;
+        display: grid;
+        align-content: space-between;
+      }
+
+      .placeholder strong {
+        color: #f1f7ff;
+        font-size: 0.9rem;
+      }
+
+      .placeholder span {
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .placeholder-image {
+        padding: 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .placeholder-image img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: #0b1220;
+        display: block;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .placeholder-image span {
+        padding: 0.52rem 0.6rem;
+      }
+
+      .close-cta {
+        border: 1px solid rgba(255, 124, 166, 0.38);
+        border-radius: 18px;
+        background: linear-gradient(150deg, rgba(20, 31, 48, 0.94), rgba(12, 20, 33, 0.92));
+        padding: 1rem;
+      }
+
+      .close-cta h2 {
+        font-size: clamp(1.4rem, 2.4vw, 2.2rem);
+      }
+
+      .close-cta p {
+        margin-top: 0.44rem;
+        color: var(--muted);
+      }
+
+      .actions {
+        margin-top: 0.82rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.58rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        padding: 0.74rem 1.08rem;
+        font-weight: 700;
+      }
+
+      .btn-primary {
+        background: linear-gradient(120deg, #ff3a65, #ff5f85);
+        color: #fff;
+        box-shadow: 0 12px 24px rgba(255, 66, 111, 0.34);
+      }
+
+      .btn-secondary {
+        border: 1px solid var(--line-strong);
+        background: rgba(10, 18, 30, 0.78);
+        color: #e8f0ff;
+      }
+
+      .progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        z-index: 70;
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .progress-bar {
+        width: 0%;
+        height: 100%;
+        background: linear-gradient(90deg, #ff4e7c, #6e8fff);
+      }
+
+      @media (max-width: 1180px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+
+        .facts {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        .chapters {
+          position: static;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 0.5rem;
+        }
+
+        .results {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 760px) {
+        .hero,
+        .facts,
+        .layout {
+          width: calc(100% - 1.2rem);
+        }
+
+        .hero,
+        .block,
+        .close-cta,
+        .chapters {
+          border-radius: 14px;
+        }
+
+        .hero,
+        .block,
+        .close-cta {
+          padding: 0.78rem;
+        }
+
+        .hero h1 {
+          font-size: clamp(1.62rem, 8.6vw, 2.25rem);
+          max-width: 100%;
+        }
+
+        .facts {
+          grid-template-columns: 1fr;
+        }
+
+        .split,
+        .results,
+        .gallery {
+          grid-template-columns: 1fr;
+        }
+
+        .chapters {
+          position: sticky;
+          top: 56px;
+          z-index: 35;
+          grid-template-columns: none;
+          display: flex;
+          overflow-x: auto;
+          gap: 0.42rem;
+          padding: 0.48rem;
+          scroll-snap-type: x proximity;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+        }
+
+        .chapters::-webkit-scrollbar {
+          display: none;
+        }
+
+        .chapters a {
+          flex: 0 0 auto;
+          white-space: nowrap;
+          font-size: 0.68rem;
+          padding: 0.32rem 0.52rem;
+          scroll-snap-align: start;
+        }
+
+        .content {
+          gap: 0.62rem;
+        }
+
+        .block h2 {
+          font-size: clamp(1.2rem, 7vw, 1.6rem);
+        }
+
+        .block h3 {
+          font-size: 0.98rem;
+        }
+
+        .block p,
+        .block li {
+          font-size: 0.93rem;
+        }
+
+        .tile,
+        .step,
+        .metric,
+        .placeholder {
+          border-radius: 10px;
+          padding: 0.6rem;
+        }
+
+        .results {
+          gap: 0.46rem;
+        }
+
+        .metric strong {
+          font-size: 1.06rem;
+        }
+
+        .placeholder {
+          min-height: 148px;
+        }
+
+        .placeholder-image {
+          padding: 0;
+        }
+
+        .actions .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
+    <main class="page">
+      <div class="back">
+        <a href="../index.html#case-studies">&larr; Back to Portfolio</a>
+      </div>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Case Study: SEO Growth & Blog Monetization</p>
+          <h1>From 0 to 410k Impressions in 6 Months</h1>
+          <p class="hero-sub">
+            How a structured SEO strategy transformed a new blog into a scalable traffic and monetization channel.
+          </p>
+        </div>
+        <aside class="proof">
+          <img src="../assets/Rkyblog/SEO2.png" alt="Search Console growth proof screenshot" />
+          <div class="proof-note">
+            <strong>Verified Search Growth Snapshot</strong>
+            <span>Overall account view from Google Search Console (not campaign-specific period only)</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="facts">
+        <article class="fact">
+          <strong>Industry</strong>
+          <span>ED-TECH</span>
+        </article>
+        <article class="fact">
+          <strong>Timeline</strong>
+          <span>6 Months</span>
+        </article>
+        <article class="fact">
+          <strong>Primary Goal</strong>
+          <span>Build Organic Visibility</span>
+        </article>
+        <article class="fact">
+          <strong>Monetization</strong>
+          <span>Google AdSense Integration</span>
+        </article>
+      </section>
+
+      <section class="layout">
+        <nav class="chapters" aria-label="Case study sections">
+          <a href="#overview">Overview</a>
+          <a href="#objective">Objective</a>
+          <a href="#strategy">Strategy</a>
+          <a href="#execution">Execution</a>
+          <a href="#results">Results</a>
+          <a href="#comparison">Before/After</a>
+          <a href="#insights">Insights</a>
+          <a href="#conclusion">Conclusion</a>
+        </nav>
+
+        <div class="content">
+          <article class="block" id="overview">
+            <h2>Overview</h2>
+            <div class="split">
+              <div class="tile">
+                <h3>The Client</h3>
+                <p>
+                  A growing brand looking to leverage content marketing to increase visibility, attract organic
+                  traffic, and generate additional revenue through their blog.
+                </p>
+              </div>
+              <div class="tile">
+                <h3>The Challenge</h3>
+                <ul>
+                  <li>No existing organic traffic</li>
+                  <li>No clear SEO strategy</li>
+                  <li>Untapped content opportunities</li>
+                  <li>No monetization structure in place</li>
+                </ul>
+                <p style="margin-top: 0.45rem">
+                  The blog was essentially starting from scratch, with no established search presence.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="objective">
+            <h2>The Objective</h2>
+            <ul>
+              <li>Build a strong organic presence from zero</li>
+              <li>Drive high-quality traffic through SEO</li>
+              <li>Establish a scalable content strategy</li>
+              <li>Monetize the blog effectively</li>
+            </ul>
+          </article>
+
+          <article class="block" id="strategy">
+            <h2>Strategy</h2>
+            <h3>How I Approached the Problem</h3>
+            <p>
+              To achieve sustainable growth, I focused on building a data-driven SEO foundation instead of chasing
+              short-term wins.
+            </p>
+            <ul>
+              <li>Identified high-impact keyword opportunities with strong search intent</li>
+              <li>Prioritized topics for quick traffic wins and long-term authority</li>
+              <li>Structured content to align with search best practices</li>
+              <li>Balanced technical performance with content quality</li>
+            </ul>
+            <p style="margin-top: 0.45rem">
+              The goal was a system where content consistently drives traffic and revenue.
+            </p>
+          </article>
+
+          <article class="block" id="execution">
+            <h2>Execution</h2>
+            <h3>What Was Implemented</h3>
+            <div class="timeline" style="margin-top: 0.55rem">
+              <div class="step">
+                <h3>1) Keyword Research & Content Planning</h3>
+                <ul>
+                  <li>In-depth keyword research using Ubersuggest</li>
+                  <li>Low-competition, high-potential keyword targeting</li>
+                  <li>Structured content roadmap creation</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>2) Technical SEO Optimization</h3>
+                <ul>
+                  <li>Regular website audits</li>
+                  <li>Fixes for technical SEO issues</li>
+                  <li>Improved crawlability and site health</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>3) Content & On-Page SEO</h3>
+                <ul>
+                  <li>Search-intent optimization for blog posts</li>
+                  <li>Headings, internal linking, metadata improvements</li>
+                  <li>On-page execution aligned with ranking intent</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>4) Collaboration & Performance</h3>
+                <ul>
+                  <li>Developer collaboration for speed improvements</li>
+                  <li>Alignment of implementation with SEO strategy</li>
+                  <li>Continuous tuning of content-performance loop</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>5) Monetization Setup</h3>
+                <ul>
+                  <li>Google AdSense integrated into the blog</li>
+                  <li>Placement optimization for revenue + UX balance</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="results">
+            <h2>Results</h2>
+            <h3>The Outcome</h3>
+            <p>Within the campaign-specific 6-month period, the blog achieved:</p>
+            <div class="results" style="margin-top: 0.62rem">
+              <div class="metric">
+                <strong>410,000+</strong>
+                <span>Google impressions</span>
+              </div>
+              <div class="metric">
+                <strong>40,000+</strong>
+                <span>Organic clicks</span>
+              </div>
+              <div class="metric">
+                <strong>0 → Consistent</strong>
+                <span>Traffic growth</span>
+              </div>
+              <div class="metric">
+                <strong>AdSense Live</strong>
+                <span>Monetization channel active</span>
+              </div>
+            </div>
+            <p style="margin-top: 0.46rem">
+              Note: The screenshot in the hero reflects an overall account-level Search Console view, while the
+              metrics above represent this specific campaign period.
+            </p>
+          </article>
+
+          <article class="block" id="comparison">
+            <h2>Before vs After</h2>
+            <div class="split" style="margin-top: 0.58rem">
+              <div class="tile">
+                <h3>Before</h3>
+                <ul>
+                  <li>No organic visibility</li>
+                  <li>No structured SEO strategy</li>
+                  <li>No traffic or monetization</li>
+                </ul>
+              </div>
+              <div class="tile">
+                <h3>After</h3>
+                <ul>
+                  <li>Strong presence on Google search</li>
+                  <li>Consistent organic traffic growth</li>
+                  <li>Revenue-generating blog system</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="insights">
+            <h2>Key Insights</h2>
+            <ul>
+              <li>Data-driven keyword selection</li>
+              <li>Consistent content execution</li>
+              <li>Strong technical SEO foundation</li>
+              <li>Alignment between content, development, and performance</li>
+            </ul>
+            <div class="gallery" style="margin-top: 0.66rem">
+              <div class="placeholder placeholder-image">
+              <img src="../assets/Rkyblog/seo-growth-snapshot-4.png" alt="Search Console snapshot showing 28.2K clicks and 11.8M impressions trend" />                <span>Landscape visual: content roadmap / keyword cluster map</span>
+              </div>
+              <div class="placeholder placeholder-image">
+                <img src="../assets/Rkyblog/seo-growth-snapshot-2.png" alt="Search Console snapshot showing 28.2K clicks and 11.8M impressions trend" />
+                <span>Search visibility and click trend snapshot (period view)</span>
+              </div>
+              <div class="placeholder placeholder-image">
+                <img src="../assets/Rkyblog/seo-growth-snapshot-3.png" alt="Search Console snapshot showing 10.6K clicks and 8.14M impressions trend" />
+                <span>Supporting trend snapshot across a second reporting window</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="conclusion">
+            <h2>Conclusion</h2>
+            <p>
+              This project demonstrates how a structured SEO strategy can transform a blog from zero visibility into a
+              scalable traffic and revenue asset.
+            </p>
+            <p style="margin-top: 0.42rem">
+              By combining keyword research, technical optimization, and consistent execution, the blog evolved into a
+              predictable growth channel.
+            </p>
+          </article>
+
+          <article class="close-cta">
+            <h2>Want Similar Results?</h2>
+            <p>If you're looking to build a traffic-generating and revenue-driven content system:</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="../index.html#contact">Book a Strategy Call</a>
+              <a class="btn btn-secondary" href="../index.html#case-studies">View More Case Studies</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script>
+      (function () {
+        const progressBar = document.getElementById("progressBar");
+        if (!progressBar) return;
+
+        const updateProgress = () => {
+          const scrollTop = window.scrollY || window.pageYOffset;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const progress = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
+          progressBar.style.width = progress + "%";
+        };
+
+        updateProgress();
+        window.addEventListener("scroll", updateProgress, { passive: true });
+        window.addEventListener("resize", updateProgress);
+      })();
+    </script>
+  </body>
+</html>

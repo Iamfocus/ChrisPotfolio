@@ -1,0 +1,17 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#141A25"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="url(#bg3)" stroke="#2C3956"/>
+  <rect x="130" y="130" width="550" height="620" rx="24" fill="#111A2C"/>
+  <rect x="720" y="130" width="750" height="190" rx="22" fill="#1A2741"/>
+  <rect x="720" y="350" width="750" height="190" rx="22" fill="#17233A"/>
+  <rect x="720" y="570" width="750" height="180" rx="22" fill="#111B2D"/>
+  <text x="170" y="235" fill="#E9F1FF" font-size="54" font-family="Poppins, Arial, sans-serif" font-weight="700">Structured Growth Blueprint</text>
+  <text x="170" y="305" fill="#9FB3D5" font-size="32" font-family="Poppins, Arial, sans-serif">From fragmented tactics to one system</text>
+  <path d="M250 620L340 530L430 600L520 470" stroke="#FF5F8D" stroke-width="10" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg3" x1="70" y1="70" x2="1530" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2436"/>
+      <stop offset="1" stop-color="#121A2A"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#141A25"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="url(#bg2)" stroke="#2C3956"/>
+  <rect x="130" y="130" width="1340" height="110" rx="18" fill="#1B2840"/>
+  <rect x="130" y="280" width="640" height="470" rx="24" fill="#0F1728"/>
+  <rect x="820" y="280" width="300" height="220" rx="20" fill="#1B2740"/>
+  <rect x="1170" y="280" width="300" height="220" rx="20" fill="#1B2740"/>
+  <rect x="820" y="530" width="650" height="220" rx="20" fill="#111A2C"/>
+  <text x="170" y="205" fill="#E9F1FF" font-size="56" font-family="Poppins, Arial, sans-serif" font-weight="700">Multi-Channel Lead Engine</text>
+  <text x="170" y="355" fill="#9FB3D5" font-size="34" font-family="Poppins, Arial, sans-serif">Ads + Landing Pages + CRM Automation</text>
+  <circle cx="930" cy="390" r="26" fill="#FF5F8D"/>
+  <circle cx="1280" cy="390" r="26" fill="#6F8EFF"/>
+  <circle cx="1145" cy="640" r="26" fill="#37D6B5"/>
+  <defs>
+    <linearGradient id="bg2" x1="70" y1="70" x2="1530" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2436"/>
+      <stop offset="1" stop-color="#121A2A"/>
+    </linearGradient>
+  </defs>
+</svg>

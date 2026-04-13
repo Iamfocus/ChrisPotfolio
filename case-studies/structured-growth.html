@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<title>Case Study | High-Converting Website Development & Performance Optimization</title>
+    <meta
+      name="description"
+      content="How a strategic development and optimization approach transformed UI designs into a fast, conversion-ready, SEO-optimized website."
+    />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Christopher Abarikwu" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Clash+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #080d14;
+        --bg-soft: #0d1522;
+        --panel: rgba(16, 25, 40, 0.9);
+        --panel-2: rgba(13, 21, 34, 0.92);
+        --line: rgba(169, 190, 230, 0.18);
+        --line-strong: rgba(169, 190, 230, 0.3);
+        --text: #edf4ff;
+        --muted: #9bb0d1;
+        --brand: #ff5f8b;
+        --brand-soft: rgba(255, 95, 139, 0.15);
+        --shadow: 0 22px 34px rgba(2, 7, 14, 0.5);
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        font-family: "Manrope", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(980px 460px at 8% 0%, rgba(75, 111, 202, 0.24), transparent 72%),
+          radial-gradient(760px 400px at 96% 92%, rgba(255, 96, 143, 0.14), transparent 76%),
+          linear-gradient(165deg, #0b111a 0%, #070c13 64%, #060a11 100%);
+      }
+
+      h1, h2, h3 {
+        font-family: "Clash Display", "Manrope", sans-serif;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+
+      p, li { margin: 0; line-height: 1.7; }
+      a { color: inherit; text-decoration: none; }
+
+      .page { width: 100%; padding-bottom: 4rem; }
+
+      .back {
+        position: sticky;
+        top: 14px;
+        z-index: 40;
+        margin: 0.9rem 0 0;
+        padding-left: clamp(1rem, 4vw, 4rem);
+      }
+
+      .back a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 999px;
+        background: rgba(8, 14, 24, 0.88);
+        color: #d8e5fd;
+        padding: 0.46rem 0.82rem;
+        font-size: 0.8rem;
+        backdrop-filter: blur(8px);
+      }
+
+      .hero {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 0.8rem auto 0;
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        background:
+          radial-gradient(720px 300px at 88% 8%, rgba(255, 95, 139, 0.1), transparent 74%),
+          radial-gradient(620px 300px at 6% 90%, rgba(87, 125, 214, 0.2), transparent 72%),
+          linear-gradient(150deg, rgba(16, 25, 40, 0.94), rgba(11, 19, 32, 0.92));
+        box-shadow: var(--shadow);
+        padding: clamp(1rem, 2.4vw, 2rem);
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(340px, 0.9fr);
+        gap: 1.2rem;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        color: #ff89ae;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.72rem;
+        font-weight: 700;
+        margin-bottom: 0.7rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.2rem, 4.6vw, 4.3rem);
+        max-width: 12.5ch;
+      }
+
+      .hero-sub {
+        margin-top: 0.8rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+        max-width: 56ch;
+      }
+
+      .proof {
+        border: 1px solid rgba(255, 124, 166, 0.3);
+        border-radius: 18px;
+        background: rgba(9, 16, 28, 0.86);
+        padding: 0.72rem;
+        display: grid;
+        align-content: start;
+        gap: 0.56rem;
+      }
+
+      .proof img {
+        width: 100%;
+        border-radius: 12px;
+        border: 1px solid var(--line-strong);
+        display: block;
+        background: #0b1220;
+      }
+
+      .proof-note {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(11, 18, 30, 0.78);
+        padding: 0.52rem 0.62rem;
+      }
+
+      .proof-note strong {
+        display: block;
+        color: #f2f7ff;
+        font-size: 0.9rem;
+      }
+
+      .proof-note span {
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .facts {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 0.9rem auto 0;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.6rem;
+      }
+
+      .fact {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--panel-2);
+        padding: 0.64rem;
+      }
+
+      .fact strong {
+        display: block;
+        color: #f2f7ff;
+        font-size: 0.94rem;
+      }
+
+      .fact span {
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+
+      .layout {
+        width: calc(100% - clamp(2rem, 6vw, 8rem));
+        margin: 1rem auto 0;
+        display: grid;
+        grid-template-columns: 250px minmax(0, 1fr);
+        gap: 0.9rem;
+      }
+
+      .chapters {
+        position: sticky;
+        top: 84px;
+        align-self: start;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 0.7rem;
+        display: grid;
+        gap: 0.42rem;
+      }
+
+      .chapters a {
+        border: 1px solid transparent;
+        border-radius: 999px;
+        background: rgba(10, 18, 30, 0.72);
+        color: #d0def6;
+        padding: 0.32rem 0.58rem;
+        font-size: 0.76rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .chapters a:hover { border-color: rgba(255, 123, 166, 0.5); }
+
+      .content { display: grid; gap: 0.8rem; }
+
+      .block {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 1rem;
+      }
+
+      .block h2 {
+        font-size: clamp(1.35rem, 2.2vw, 2.1rem);
+        margin-bottom: 0.5rem;
+      }
+
+      .block h3 {
+        margin-top: 0.72rem;
+        margin-bottom: 0.24rem;
+        font-size: 1.06rem;
+      }
+
+      .block p, .block li { color: var(--muted); font-size: 0.98rem; }
+
+      .block ul {
+        margin: 0.36rem 0 0;
+        padding-left: 1.1rem;
+        display: grid;
+        gap: 0.28rem;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.62rem;
+      }
+
+      .tile {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(10, 18, 30, 0.72);
+        padding: 0.7rem;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 0.58rem;
+      }
+
+      .step {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: rgba(10, 18, 30, 0.72);
+        padding: 0.68rem;
+      }
+
+      .step h3 { margin: 0; }
+
+      .results {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.56rem;
+      }
+
+      .metric {
+        border: 1px solid rgba(255, 124, 166, 0.36);
+        border-radius: 12px;
+        background: linear-gradient(145deg, var(--brand-soft), rgba(10, 18, 30, 0.78));
+        padding: 0.64rem;
+      }
+
+      .metric strong {
+        display: block;
+        color: #ff9cbe;
+        font-family: "Clash Display", "Manrope", sans-serif;
+        font-size: 1.2rem;
+      }
+
+      .metric span {
+        color: #dbe8ff;
+        font-size: 0.82rem;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.58rem;
+      }
+
+      .placeholder {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background:
+          radial-gradient(240px 130px at 86% 14%, rgba(255, 95, 139, 0.18), transparent 74%),
+          linear-gradient(150deg, rgba(15, 24, 38, 0.92), rgba(9, 16, 28, 0.9));
+        min-height: 190px;
+        padding: 0.64rem;
+        display: grid;
+        align-content: space-between;
+      }
+
+      .placeholder strong {
+        color: #f1f7ff;
+        font-size: 0.9rem;
+      }
+
+      .placeholder span {
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .placeholder-image {
+        padding: 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .placeholder-image img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: #0b1220;
+        display: block;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .placeholder-image span {
+        padding: 0.52rem 0.6rem;
+      }
+
+      .close-cta {
+        border: 1px solid rgba(255, 124, 166, 0.38);
+        border-radius: 18px;
+        background: linear-gradient(150deg, rgba(20, 31, 48, 0.94), rgba(12, 20, 33, 0.92));
+        padding: 1rem;
+      }
+
+      .close-cta h2 { font-size: clamp(1.4rem, 2.4vw, 2.2rem); }
+      .close-cta p { margin-top: 0.44rem; color: var(--muted); }
+
+      .actions {
+        margin-top: 0.82rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.58rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        padding: 0.74rem 1.08rem;
+        font-weight: 700;
+      }
+
+      .btn-primary {
+        background: linear-gradient(120deg, #ff3a65, #ff5f85);
+        color: #fff;
+        box-shadow: 0 12px 24px rgba(255, 66, 111, 0.34);
+      }
+
+      .btn-secondary {
+        border: 1px solid var(--line-strong);
+        background: rgba(10, 18, 30, 0.78);
+        color: #e8f0ff;
+      }
+
+      @media (max-width: 1180px) {
+        .hero { grid-template-columns: 1fr; }
+        .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .layout { grid-template-columns: 1fr; }
+        .chapters {
+          position: static;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 0.5rem;
+        }
+        .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+
+      @media (max-width: 760px) {
+        .hero, .facts, .layout { width: calc(100% - 1.2rem); }
+        .hero, .block, .close-cta, .chapters { border-radius: 14px; }
+        .hero, .block, .close-cta { padding: 0.82rem; }
+        .hero h1 { font-size: clamp(1.7rem, 9vw, 2.4rem); max-width: 100%; }
+        .facts { grid-template-columns: 1fr; }
+        .split, .results, .gallery { grid-template-columns: 1fr; }
+        .chapters {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          padding: 0.6rem;
+        }
+        .actions .btn { width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="back">
+        <a href="../index.html#case-studies">&larr; Back to Portfolio</a>
+      </div>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Case Study: Website Development & Performance Optimization</p>
+          <h1>Built a High-Performance Website Designed for Conversion</h1>
+          <p class="hero-sub">
+            How a strategic approach to development and optimization transformed a UI design into a fast,
+            user-friendly, and search-optimized website.
+          </p>
+        </div>
+        <aside class="proof">
+          <img src="../assets/imin/pic1.png" alt="Website performance and optimization project snapshot" />
+          <div class="proof-note">
+            <strong>Development + Performance Snapshot</strong>
+            <span>UI-to-live build quality, speed readiness, and SEO implementation outcomes</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="facts">
+        <article class="fact">
+          <strong>UI-to-Live</strong>
+          <span>Accurate Design Implementation</span>
+        </article>
+        <article class="fact">
+          <strong>High Speed</strong>
+          <span>Optimized Load Performance</span>
+        </article>
+        <article class="fact">
+          <strong>SEO-Ready</strong>
+          <span>Structured for Search Visibility</span>
+        </article>
+        <article class="fact">
+          <strong>Conversion Focus</strong>
+          <span>User-Friendly Experience Across Devices</span>
+        </article>
+      </section>
+
+      <section class="layout">
+        <nav class="chapters" aria-label="Case study sections">
+          <a href="#overview">Overview</a>
+          <a href="#objective">Objective</a>
+          <a href="#strategy">Strategy</a>
+          <a href="#execution">Execution</a>
+          <a href="#results">Results</a>
+          <a href="#comparison">Before/After</a>
+          <a href="#insights">Insights</a>
+          <a href="#conclusion">Conclusion</a>
+        </nav>
+
+        <div class="content">
+          <article class="block" id="overview">
+            <h2>Overview</h2>
+            <div class="split">
+              <div class="tile">
+                <h3>The Client</h3>
+                <p>
+                  A business with a ready UI design, looking to transform it into a fully functional website that is
+                  visually appealing, fast, and optimized for search engines.
+                </p>
+              </div>
+              <div class="tile">
+                <h3>The Challenge</h3>
+                <ul>
+                  <li>Needed accurate translation of UI design into a live website</li>
+                  <li>Risk of poor performance affecting user experience</li>
+                  <li>Lack of proper SEO structure during development</li>
+                  <li>Potential disconnect between design and functionality</li>
+                </ul>
+                <p style="margin-top: 0.45rem">
+                  The goal wasn't just to build a website. It was to build one that performs.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="objective">
+            <h2>The Objective</h2>
+            <ul>
+              <li>Develop a visually appealing and functional website</li>
+              <li>Ensure seamless user experience across devices</li>
+              <li>Optimize for speed and performance</li>
+              <li>Implement SEO best practices from the ground up</li>
+            </ul>
+          </article>
+
+          <article class="block" id="strategy">
+            <h2>Strategy</h2>
+            <h3>How I Approached the Problem</h3>
+            <p>
+              Rather than treating this as a standard development task, I approached it as a conversion and
+              performance-focused build.
+            </p>
+            <ul style="margin-top: 0.45rem">
+              <li>Ensured the design was implemented with usability in mind</li>
+              <li>Prioritized speed and technical performance from the start</li>
+              <li>Integrated SEO best practices during development, not after</li>
+              <li>Focused on creating a scalable and maintainable system</li>
+            </ul>
+            <p style="margin-top: 0.45rem">
+              The goal was to build a website that not only looks good but supports growth and conversions.
+            </p>
+          </article>
+
+          <article class="block" id="execution">
+            <h2>Execution</h2>
+            <h3>What Was Implemented</h3>
+            <div class="timeline" style="margin-top: 0.55rem">
+              <div class="step">
+                <h3>1) UI-to-Website Development</h3>
+                <ul>
+                  <li>Translated provided UI designs into a fully functional website</li>
+                  <li>Maintained visual consistency and responsiveness across devices</li>
+                  <li>Ensured clean and structured layout for usability</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>2) WordPress & Elementor Implementation</h3>
+                <ul>
+                  <li>Built the website using WordPress and Elementor</li>
+                  <li>Enabled flexible content management for future updates</li>
+                  <li>Ensured efficient and scalable page structure</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>3) SEO Optimization</h3>
+                <ul>
+                  <li>Implemented on-page SEO best practices during development</li>
+                  <li>Structured headings, metadata, and internal linking</li>
+                  <li>Ensured search engine-friendly architecture</li>
+                </ul>
+              </div>
+              <div class="step">
+                <h3>4) Speed & Performance Optimization</h3>
+                <ul>
+                  <li>Optimized images and assets for faster load times</li>
+                  <li>Improved overall site performance and responsiveness</li>
+                  <li>Ensured smooth user experience across devices</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="results">
+            <h2>Results</h2>
+            <h3>The Outcome</h3>
+            <p>The project delivered:</p>
+            <div class="results" style="margin-top: 0.62rem">
+              <div class="metric">
+                <strong>Live Build</strong>
+                <span>Fully functional website launched</span>
+              </div>
+              <div class="metric">
+                <strong>Fast UX</strong>
+                <span>Improved speed and performance</span>
+              </div>
+              <div class="metric">
+                <strong>SEO Foundation</strong>
+                <span>Search-ready site architecture</span>
+              </div>
+              <div class="metric">
+                <strong>Higher Intent</strong>
+                <span>Conversion-friendly user journey</span>
+              </div>
+            </div>
+            <p style="margin-top: 0.45rem">
+              The result is a website that serves as a high-performing digital asset, not just an online presence.
+            </p>
+          </article>
+
+          <article class="block" id="comparison">
+            <h2>Before vs After</h2>
+            <div class="split" style="margin-top: 0.58rem">
+              <div class="tile">
+                <h3>Before</h3>
+                <ul>
+                  <li>Static UI design with no functionality</li>
+                  <li>No performance optimization</li>
+                  <li>No SEO structure in place</li>
+                </ul>
+              </div>
+              <div class="tile">
+                <h3>After</h3>
+                <ul>
+                  <li>Fully functional, responsive website</li>
+                  <li>Optimized for speed and performance</li>
+                  <li>SEO-ready structure for search visibility</li>
+                  <li>Conversion-friendly user experience</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="insights">
+            <h2>Key Insights</h2>
+            <ul>
+              <li>Integrating SEO during development (not after launch)</li>
+              <li>Prioritizing speed and performance early</li>
+              <li>Aligning design with usability and conversion goals</li>
+              <li>Building with scalability and flexibility in mind</li>
+            </ul>
+              <div class="gallery" style="margin-top: 0.66rem">
+              <div class="placeholder placeholder-image">
+              <img src="../assets/imin/pic2.png" alt="Search Console snapshot showing 28.2K clicks and 11.8M impressions trend" />                
+              <span>Meta Ads Report 1</span>
+              </div>
+              <div class="placeholder placeholder-image">
+                <img src="../assets/imin/pic3.png" alt="Search Console snapshot showing 28.2K clicks and 11.8M impressions trend" />
+                <span>Meta Ads Report 2</span>
+              </div>
+              <div class="placeholder placeholder-image">
+                <img src="../assets/imin/pic4.png" alt="Search Console snapshot showing 10.6K clicks and 8.14M impressions trend" />
+                <span>Meta Ads Report 3</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="block" id="conclusion">
+            <h2>Conclusion</h2>
+            <p>
+              This project highlights the importance of building websites as performance-driven assets, not just visual
+              platforms.
+            </p>
+            <p style="margin-top: 0.42rem">
+              By combining strong development practices with SEO and optimization, the website was positioned to support
+              both user experience and long-term growth.
+            </p>
+          </article>
+
+          <article class="close-cta">
+            <h2>Need a Website That Actually Converts?</h2>
+            <p>If your current website isn't delivering results or you're building one from scratch:</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="../index.html#contact">Book a Strategy Call</a>
+              <a class="btn btn-secondary" href="../index.html#case-studies">View More Case Studies</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0E1320"/>
+  <rect x="84" y="72" width="1432" height="756" rx="22" fill="#111827" stroke="#2A3854"/>
+  <rect x="84" y="72" width="1432" height="58" rx="22" fill="#1A2538"/>
+  <circle cx="124" cy="101" r="7" fill="#FF6A8E"/>
+  <circle cx="146" cy="101" r="7" fill="#FFD36A"/>
+  <circle cx="168" cy="101" r="7" fill="#58D7B3"/>
+  <rect x="210" y="88" width="540" height="26" rx="10" fill="#2A3A58"/>
+
+  <rect x="130" y="162" width="360" height="616" rx="18" fill="#131E31"/>
+  <text x="162" y="226" fill="#EAF2FF" font-size="32" font-family="Poppins, Arial, sans-serif" font-weight="700">Landing Page SEO</text>
+  <text x="162" y="278" fill="#9EB1D0" font-size="22" font-family="Poppins, Arial, sans-serif">Client Acquisition System</text>
+  <rect x="162" y="316" width="288" height="12" rx="6" fill="#2C3E60"/>
+  <rect x="162" y="340" width="270" height="12" rx="6" fill="#2C3E60"/>
+  <rect x="162" y="364" width="248" height="12" rx="6" fill="#2C3E60"/>
+
+  <rect x="162" y="434" width="20" height="20" rx="10" fill="#FF6A8E"/>
+  <rect x="198" y="438" width="206" height="12" rx="6" fill="#D7E4FF" fill-opacity="0.88"/>
+
+  <rect x="162" y="478" width="20" height="20" rx="10" fill="#6F8EFF"/>
+  <rect x="198" y="482" width="226" height="12" rx="6" fill="#D7E4FF" fill-opacity="0.88"/>
+
+  <rect x="162" y="522" width="20" height="20" rx="10" fill="#58D7B3"/>
+  <rect x="198" y="526" width="190" height="12" rx="6" fill="#D7E4FF" fill-opacity="0.88"/>
+
+  <rect x="536" y="162" width="936" height="616" rx="18" fill="#0F1828"/>
+  <rect x="570" y="194" width="868" height="84" rx="14" fill="#1D2A44"/>
+  <text x="610" y="245" fill="#EAF2FF" font-size="26" font-family="Poppins, Arial, sans-serif" font-weight="600">Predictable Client Acquisition System</text>
+
+  <rect x="570" y="304" width="420" height="210" rx="16" fill="#13223A"/>
+  <rect x="1018" y="304" width="420" height="210" rx="16" fill="#13223A"/>
+  <rect x="570" y="542" width="868" height="204" rx="16" fill="#111F36"/>
+
+  <path d="M640 688C730 612 790 642 865 584C940 526 995 536 1070 470" stroke="#FF6A8E" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="640" cy="688" r="14" fill="#FF6A8E"/>
+  <circle cx="865" cy="584" r="14" fill="#6F8EFF"/>
+  <circle cx="1070" cy="470" r="14" fill="#58D7B3"/>
+
+  <rect x="1210" y="602" width="196" height="52" rx="26" fill="url(#btn)"/>
+  <text x="1256" y="635" fill="#FFFFFF" font-size="22" font-family="Poppins, Arial, sans-serif" font-weight="700">View Case</text>
+
+  <defs>
+    <linearGradient id="btn" x1="1210" y1="602" x2="1406" y2="654" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4F82"/>
+      <stop offset="1" stop-color="#FF7AA7"/>
+    </linearGradient>
+  </defs>
+</svg>
